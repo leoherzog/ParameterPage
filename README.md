@@ -6,7 +6,7 @@ Sometimes you just need one simple informational web page. A landing page for a 
 
 Simply add a title or description as URL parameters to this page, and the content is displayed on page load. There are also options for an image and/or button link to another page for calls to action.
 
-Thanks to [Pico.CSS](https://picocss.com/) for making this page look nice. This includes a responsive layout and automatic light/dark theme support.
+Thanks to [femto](https://github.com/leoherzog/femto), a fork of [Pico CSS](https://picocss.com/), for making this page look nice. This includes a responsive layout and automatic light/dark theme support.
 
 ## License
 
